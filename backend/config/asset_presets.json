@@ -1,0 +1,61 @@
+{
+  "presets": {
+    "BTCUSD": {
+      "symbol": "BTCUSD",
+      "name": "Bitcoin",
+      "asset_class": "crypto",
+      "base_currency": "BTC",
+      "quote_currency": "USD",
+      "initial_price": 50000.0,
+      "tick_size": 0.01,
+      "lot_size": 0.0001,
+      "description": "Bitcoin - Principal criptomoeda"
+    },
+    "ETHUSD": {
+      "symbol": "ETHUSD",
+      "name": "Ethereum",
+      "asset_class": "crypto",
+      "initial_price": 3000.0,
+      "tick_size": 0.01,
+      "lot_size": 0.001
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "asset_class": "stocks",
+      "initial_price": 180.0,
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "trading_session": "us_regular"
+    },
+    "EURUSD": {
+      "symbol": "EURUSD",
+      "name": "Euro/US Dollar",
+      "asset_class": "forex",
+      "initial_price": 1.085,
+      "tick_size": 0.00001,
+      "lot_size": 1000.0,
+      "trading_session": "24/5"
+    }
+  },
+  "custom_example": {
+    "symbol": "MYASSET",
+    "name": "Meu Ativo Customizado",
+    "asset_class": "stocks",
+    "initial_price": 100.0,
+    "tick_size": 0.01,
+    "lot_size": 1.0,
+    "volatility_config": {
+      "base_volatility": 0.02,
+      "jump_probability": 0.001
+    },
+    "liquidity_config": {
+      "avg_order_size": 10.0,
+      "book_depth_levels": 10,
+      "market_order_rate": 0.4
+    },
+    "spread_config": {
+      "base_spread_bps": 5.0
+    }
+  }
+}
